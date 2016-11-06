@@ -1,8 +1,7 @@
 # JS&NodeJS stack
 
-* [Meteor](www.meteor.com)
+* [Meteor](https://www.meteor.com)
 
-* [TTT](www.meteor.com)
 * * [SSL for Meteor](https://github.com/nourharidy/meteor-ssl)
 
 * * [Force SSL for Meteor](https://atmospherejs.com/meteor/force-ssl)
