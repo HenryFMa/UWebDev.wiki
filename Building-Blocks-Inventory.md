@@ -1,6 +1,4 @@
 # JS&NodeJS stack
------------------------
-
 * [Meteor](www.meteor.com)
 
 * * [SSL for Meteor](https://github.com/nourharidy/meteor-ssl)
